@@ -1,13 +1,13 @@
-nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
-1      Generación 1 · a ciegas               1      105         35        0      0
-1      Generación 2 · con hilo               1       10          8        0      0
-1      Generación 3 · sin nombre             1       10          8        0      0
-2      Generación 1 · a ciegas               1      645        215        0      0
-2      Generación 2 · con hilo               1       51         40        0      0
-2      Generación 3 · sin nombre             1       51         40        0      0
-3      Generación 1 · a ciegas               1    38464      13823        0      0
-3      Generación 2 · con hilo               1      361        335        0      0
-3      Generación 3 · sin nombre             1      361        335        0      0
-4      Generación 1 · a ciegas               1  4719325    1727999        0      0
-4      Generación 2 · con hilo               1     6918      13715        0      0
-4      Generación 3 · sin nombre             1     6918      13715        0      0
+nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
+1      Generación 1 · a ciegas               1      105         35        0      0
+1      Generación 2 · con hilo               1       10          8        0      0
+1      Generación 3 · vecindario             1        6          1        0      5
+2      Generación 1 · a ciegas               1      645        215        0      0
+2      Generación 2 · con hilo               1       51         40        0      0
+2      Generación 3 · vecindario             1       23          5        0     17
+3      Generación 1 · a ciegas               1    38464      13823        0      0
+3      Generación 2 · con hilo               1      361        335        0      0
+3      Generación 3 · vecindario             1       86         10        0    119
+4      Generación 1 · a ciegas               1  4719325    1727999        0      0
+4      Generación 2 · con hilo               1     6918      13715        0      0
+4      Generación 3 · vecindario             1     1994       1256        0   2462

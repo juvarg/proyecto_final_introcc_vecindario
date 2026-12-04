@@ -13,23 +13,28 @@
 
 
 def regla_1(mundo, caso, estado, decision):
-    """Regla 1: Bárbara no puede estar en la misma casa que su gato."""
-    if decision == "Bárbara en casa 1" and "gato en casa 1" in estado:
-        return True
-    if decision == "Bárbara en casa 2" and "gato en casa 2" in estado:
-        return True
-    if decision == "Bárbara en casa 3" and "gato en casa 3" in estado:
-        return True
+    """Regla 1: Si una pista pone a X a la izquierda de Y, X no va en la última casa ni Y en la primera."""
+    cosa, k = decision
+    for pista in caso["pistas"]:
+        if pista[0] in ("izquierda", "antes"):
+            x, y = pista[1], pista[2]
+            if cosa == x and k == caso["n"] - 1:
+                return True
+            if cosa == y and k == 0:
+                return True
     return False
 
 def regla_2(mundo, caso, estado, decision):
-    """Regla 2: El perro no puede estar en la misma casa que el gato."""
-    if decision == "perro en casa 1" and "gato en casa 1" in estado:
-        return True
-    if decision == "perro en casa 2" and "gato en casa 2" in estado:
-        return True
-    if decision == "perro en casa 3" and "gato en casa 3" in estado:
-        return True
+    """Regla 2: Si a una cosa sin ubicar no le queda ninguna casa que cumpla una pista, esa decisión no lleva a ninguna solución."""
+    nuevo = mundo.aplicar(caso, estado, decision)["casa"]
+    for pista in caso["pistas"]:
+        for cosa in mundo.cosas_de_pista(pista):
+            if cosa in nuevo:
+                continue
+            ocupadas = set(nuevo[otra] for otra in mundo.de_la_misma_categoria(caso, cosa) if otra in nuevo)
+            posibles = [k for k in range(caso["n"]) if k not in ocupadas]
+            if posibles and all(mundo.cumple(caso, pista, dict(nuevo, **{cosa: k})) is False for k in posibles):
+                return True
     return False
 
 REGLAS = [regla_1, regla_2]          # las reglas que usa el agente; para apagar una, quitenla de esta lista

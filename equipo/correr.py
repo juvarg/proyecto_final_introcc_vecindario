@@ -23,7 +23,7 @@ import guion
 GENERACIONES = [   # (agente, nombre, descripcion, eventos por segundo en la pelicula)
     (g1_a_ciegas, "Generación 1 · a ciegas", "Decide todo y solo al final pregunta si rompió una regla.", 25),
     (g2_con_hilo, "Generación 2 · con hilo", "Pregunta después de cada decisión y se devuelve apenas algo falla.", 8),
-    (g3_vecindario, "Generación 3 · sin nombre", "Por ahora es una copia de la generación 2.", 3),
+    (g3_vecindario, "Generación 3 · vecindario", "Usa las reglas del vecindario para resolver el problema.", 3),
 ]
 VOCES = os.path.join(AQUI, "voces")
 orden = sys.argv[1] if len(sys.argv) > 1 else ""

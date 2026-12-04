@@ -22,8 +22,17 @@ def regla_1(mundo, caso, estado, decision):
         return True
     return False
 
+def regla_2(mundo, caso, estado, decision):
+    """Regla 2: El perro no puede estar en la misma casa que el gato."""
+    if decision == "perro en casa 1" and "gato en casa 1" in estado:
+        return True
+    if decision == "perro en casa 2" and "gato en casa 2" in estado:
+        return True
+    if decision == "perro en casa 3" and "gato en casa 3" in estado:
+        return True
+    return False
 
-REGLAS = [regla_1]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
+REGLAS = [regla_1, regla_2]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
 
 
 def descartada(mundo, caso, estado, decision):

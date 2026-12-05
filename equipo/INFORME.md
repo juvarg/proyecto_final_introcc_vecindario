@@ -1,6 +1,6 @@
 # Informe del equipo: vecindario
 
-Integrantes: 
+Integrantes: Lucia Calderon Perdomo, Sebastian Bernal Payan, Durley Avalo Triana, Juan Jose Vargas
 
 ## 1. El mundo
 

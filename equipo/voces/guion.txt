@@ -1,32 +1,32 @@
 Guion del narrador. Guarden cada audio en esta carpeta con el nombre indicado (.mp3).
 
 g1_e000.mp3
-    Hola, Pixie. No sabes nada de esta cueva, así que camina. Ya veremos qué pasa cuando se te apague el farol.
+    Primera generación, vas a ciegas: decides las nueve cosas y solo al final preguntas si rompiste alguna pista.
 
-g1_e013.mp3
-    Primer pozo, Pixie. No lo viste venir. Y lo peor: tampoco lo vas a recordar.
+g1_e010.mp3
+    Recién ahora te enteras: después de nueve decisiones, el gato no vive en la casa azul. Todo ese camino era trabajo perdido.
+
+g1_e931.mp3
+    Llegas al conejo de Celmira en el evento 931. La segunda generación va a llegar mucho antes.
 
 g2_e000.mp3
-    Segunda generación. Ahora preguntas después de cada paso, y si algo falla te devuelves por el hilo.
+    Segunda generación: preguntas después de cada decisión y, si una pista se rompe, te devuelves sin seguir por ahí.
 
-g2_e006.mp3
-    Te caíste igual. Pero bien: seguiste el hilo, volviste a donde estabas y probaste otro camino.
+g2_e005.mp3
+    El mismo error del gato y la casa azul, pero ahora lo ves en la quinta decisión y cortas la rama.
 
-g2_e014.mp3
-    Pixie... ¿otra vez? Tienes hilo, pero no tienes memoria.
+g2_e089.mp3
+    La solución llega en el evento 89, no en el 931. Preguntar a tiempo te ahorró casi todo el camino.
 
 g3_e000.mp3
-    Tercera generación. Ahora llevas una libreta: lo que aprendas de la cueva ya no se te olvida.
+    Tercera generación: antes de dar cada paso piensas, y si una regla te asegura que por ahí no hay solución, ni lo intentas.
 
-g3_e006.mp3
-    Una caída. Anótala, Pixie: ese pozo no lo vuelves a pisar.
+g3_e004.mp3
+    Eso es una poda. Con el perro en la casa 2, la amarilla tiene que ser la 1, así que ni pruebas la roja ahí.
 
-g3_e012.mp3
-    ¿Sientes la brisa? Solo te queda una casilla vecina sin revisar. El pozo tiene que estar ahí.
+g3_e029.mp3
+    Otra poda: el perro no puede ir en la casa 1, porque la amarilla debe quedar a su izquierda y ahí no hay casa.
 
-g3_e014.mp3
-    Eso. No diste el paso, y lo supiste sin caer.
-
-g3_e026.mp3
-    Doce pasos, justo el aceite que tenías. Muy bien, Pixie. Ahora sigue buscando, por si hay otro camino.
+g3_e041.mp3
+    La solución, en el evento 41: menos de la mitad que en la segunda generación. Y el conejo sigue siendo de Celmira.
 

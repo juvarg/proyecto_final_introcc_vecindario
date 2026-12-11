@@ -34,7 +34,7 @@ Una regla de poda es una implicación: si se cumple la condición, la decisión 
 
 **Regla 1.** Si una pista dice que X vive a la izquierda de Y (justo a la izquierda o simplemente más a la izquierda), y la decisión pone a X en la última casa o a Y en la primera, entonces esa decisión no lleva a ninguna solución.
 
-Por qué es verdadera: que X esté a la izquierda de Y obliga a que la casa de X sea menor que la de Y. Si X está en la última casa, Y tendría que estar en una casa que no existe, y si Y está en la primera, X tendría que estar antes de la primera. Esto se saca solo de la pista y del número de casas, sin haber ubicado a nadie más, y por eso `viola` no lo ve: la otra cosa de la pista todavía no tiene casa.
+Por qué es verdadera: que X esté a la izquierda de Y obliga a que la casa de X sea menor que la de Y. Si X está en la última casa, Y tendría que estar en una casa que no existe, y si Y está en la primera, X tendría que estar antes de la primera. Esto se saca solo de la pista y del número de casas, sin haber ubicado a nadie más, y por eso "viola" no lo ve: la otra cosa de la pista todavía no tiene casa.
 
 **Regla 2.** Si, después de aplicar la decisión, hay una pista que nombra a una cosa sin ubicar, y en cada una de las casas que todavía le quedan libres a esa cosa la pista se rompe, entonces esa decisión no lleva a ninguna solución.
 
